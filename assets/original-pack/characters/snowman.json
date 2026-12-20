@@ -1,0 +1,55 @@
+{
+  "id": "char.snowman",
+  "version": 1,
+  "kind": "character",
+  "name": "Snowman",
+  "role": "islander · comes in winter",
+  "place": "ada",
+  "tags": [
+    "ahali",
+    "mevsim"
+  ],
+  "parts": {
+    "body": {
+      "shape": "barrel",
+      "paint": {
+        "color": "paper"
+      }
+    },
+    "head": {
+      "shape": "ball",
+      "paint": {
+        "color": "paper"
+      }
+    },
+    "face": {
+      "eyes": "dot",
+      "nose": true,
+      "mouth": "smile",
+      "cheeks": true
+    },
+    "arms": {
+      "type": "pegs",
+      "paint": {
+        "color": "wood"
+      }
+    },
+    "hat": {
+      "type": "top",
+      "paint": {
+        "color": "ink"
+      }
+    },
+    "extras": [
+      {
+        "type": "scarf",
+        "paint": {
+          "color": "cool"
+        }
+      }
+    ]
+  },
+  "motion": {
+    "personality": "calm"
+  }
+}

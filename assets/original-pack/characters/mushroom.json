@@ -1,0 +1,38 @@
+{
+  "id": "char.mushroom",
+  "version": 1,
+  "kind": "character",
+  "name": "Mushroom",
+  "role": "islander · comes out after the rain",
+  "place": "ada",
+  "tags": [
+    "ahali",
+    "doğa"
+  ],
+  "parts": {
+    "body": {
+      "shape": "barrel",
+      "paint": {
+        "color": "paper"
+      }
+    },
+    "head": {
+      "shape": "acorn",
+      "paint": {
+        "color": "paper"
+      }
+    },
+    "face": {
+      "eyes": "sleepy",
+      "cheeks": true,
+      "mouth": "o"
+    },
+    "hat": {
+      "type": "mushroom"
+    }
+  },
+  "motion": {
+    "personality": "sleepy"
+  },
+  "scale": 0.8
+}

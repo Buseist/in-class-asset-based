@@ -1,0 +1,55 @@
+{
+  "id": "char.towner.c",
+  "version": 1,
+  "kind": "character",
+  "name": "Towner · Rabbit",
+  "role": "07 · the crowd of the square",
+  "place": "07",
+  "parts": {
+    "body": {
+      "shape": "bell",
+      "paint": {
+        "pattern": "checker",
+        "colors": [
+          "paper",
+          "green"
+        ]
+      }
+    },
+    "neck": {
+      "height": 0.05
+    },
+    "head": {
+      "shape": "ball",
+      "paint": {
+        "color": "paper"
+      }
+    },
+    "ears": {
+      "shape": "rabbit",
+      "paint": {
+        "color": "paper"
+      }
+    },
+    "face": {
+      "eyes": "dot",
+      "cheeks": true,
+      "mouth": "smile"
+    },
+    "arms": {
+      "type": "pegs"
+    },
+    "held": {
+      "type": "book"
+    }
+  },
+  "motion": {
+    "personality": "jittery"
+  },
+  "scale": 0.9,
+  "tags": [
+    "mekân",
+    "ahali",
+    "hayvan"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "char.bear",
+  "version": 1,
+  "kind": "character",
+  "name": "Bear",
+  "role": "islander · beekeeper",
+  "place": "ada",
+  "tags": [
+    "ahali",
+    "hayvan"
+  ],
+  "parts": {
+    "body": {
+      "shape": "barrel",
+      "paint": {
+        "pattern": "fur",
+        "colors": [
+          "wood",
+          "ink"
+        ]
+      }
+    },
+    "neck": {
+      "height": 0.04,
+      "paint": {
+        "color": "wood"
+      }
+    },
+    "head": {
+      "shape": "ball",
+      "paint": {
+        "color": "wood"
+      }
+    },
+    "ears": {
+      "shape": "round",
+      "paint": {
+        "color": "wood"
+      }
+    },
+    "face": {
+      "eyes": "dot",
+      "nose": true,
+      "mouth": "line"
+    },
+    "arms": {
+      "type": "pegs",
+      "paint": {
+        "color": "wood"
+      }
+    }
+  },
+  "motion": {
+    "personality": "calm"
+  },
+  "scale": 1.1
+}
